@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rent-a-Car</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Rent a Car LEO</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#cars">Cars</a></li>
+                <li><a href="#booking">Booking</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Welcome to Rent-a-Car</h1>
+        <p>Your trusted partner for car rentals.</p>
+        <button onclick="scrollToSection('cars')">Explore Cars</button>
+    </section>
+
+    <section id="cars">
+        <h2>Available Cars</h2>
+        <div class="car-list">
+            <div class="car">
+                <img src="golf8.webp" alt="Golf 8">
+                <h3>Golf 8</h3>
+                <p>$50/day</p>
+                <button onclick="bookCar('Golf 8')">Book Now</button>
+            </div>
+            <div class="car">
+                <img src="skoda.jpg" alt="Skoda">
+                <h3>Skoda</h3>
+                <p>$70/day</p>
+                <button onclick="bookCar('Skoda')">Book Now</button>
+            </div>
+            <div class="car">
+                <img src="pasat.avif" alt="Passat">
+                <h3>Passat</h3>
+                <p>$80/day</p>
+                <button onclick="bookCar('Passat')">Book Now</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking">
+        <h2>Book Your Car</h2>
+        <form id="bookingForm">
+            <label for="carType">Car Type:</label>
+            <select id="carType" required>
+                <option value="">Select a car</option>
+                <option value="Golf 8">Golf 8</option>
+                <option value="Skoda">Skoda</option>
+                <option value="Passat">Passat</option>
+            </select>
+            <label for="startDate">Start Date:</label>
+            <input type="date" id="startDate" required>
+            <label for="endDate">End Date:</label>
+            <input type="date" id="endDate" required>
+            <button type="submit">Submit Booking</button>
+        </form>
+    </section>
+
+    <section id="features">
+        <h2>Why Choose Us?</h2>
+        <div class="features-grid">
+            <div class="feature">
+                <div class="feature-icon">🚗</div>
+                <h3>Wide Selection</h3>
+                <p>Choose from a variety of cars to suit your needs.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">💰</div>
+                <h3>Affordable Prices</h3>
+                <p>Competitive rates for all our vehicles.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🛡️</div>
+                <h3>Safe & Reliable</h3>
+                <p>All cars are regularly maintained and insured.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">📞</div>
+                <h3>24/7 Support</h3>
+                <p>We're here to help whenever you need us.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: info@rentacar.com</p>
+        <p>Phone: -</p>
+        <p>Address:  City, State 12345</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Rent-a-Car. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
